@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "entropy-relay": {
+      "type": "streamable-http",
+      "url": "https://entropy-relay.xyz/mcp"
+    }
+  }
+}
